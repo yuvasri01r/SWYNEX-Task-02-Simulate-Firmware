@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,24 records processed and output file created,SIMULATOR EXECUTION SUCCESSFUL | Records processed: 24 | Output saved: /mnt/data/swynex_task2_package/working-output.csv | Threshold logic: value >= threshold means ALERT; otherwise NORMAL.,PASS,evidence/T01-normal-input.txt
+T02,Missing or empty input,Clear file-not-found error; no successful output,SIMULATOR ERROR: Input file not found: missing-input.csv,PASS,evidence/T02-missing-input.txt
+T03,Constraint violation (non-numeric value),Reject non-numeric value with line number,SIMULATOR ERROR: Invalid numeric value or threshold at line 2,PASS,evidence/T03-invalid-input.txt
